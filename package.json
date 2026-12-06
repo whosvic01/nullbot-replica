@@ -1,0 +1,17 @@
+{
+  "name": "nullbot-replica",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "High-speed EVM NFT mint engine: SeaDrop (OpenSea) GTD/FCFS + generic contract mints. Original implementation built from public specs.",
+  "bin": {
+    "nbot": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node src/selftest.js"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0",
+    "undici": "^8.13.1"
+  }
+}
