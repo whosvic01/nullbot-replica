@@ -1,0 +1,14 @@
+# .gitignore — mint-bot public repo
+# NEVER commit anything that can decrypt or identify the live wallets.
+vault.json
+sessions.json
+.vault-password
+.env
+.env.*
+*.log
+rpc-rank-cache-*.json
+*-result.json
+archive/
+netlab/
+snapshots/
+node_modules/
